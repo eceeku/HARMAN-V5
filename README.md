@@ -23,4 +23,14 @@ Dosyaların bulunduğu `harman-tutun-evi` klasörünü `C:\xampp\htdocs` içine 
 - [Masaüstü wireframe](https://www.figma.com/design/cO2wQIEnuK97Yus5vxDHcb?node-id=1-2)
 - [Mobil wireframe](https://www.figma.com/design/cO2wQIEnuK97Yus5vxDHcb?node-id=1-61)
 
-Canlı masaüstü sayfası, tema geçişi ve aroma ekleme işlemi 19 Aralık 2026 tarihinde tarayıcıda doğrulandı. İletişim formu boş alanları engelledi ve test POST isteği PHP onay sayfasına ulaştı. Mobil ekran görüntüsü ve canlı ekran görüntülerinin README'ye eklenmesi henüz tamamlanmadı.
+Canlı masaüstü sayfası, tema geçişi ve aroma ekleme işlemi 19 Aralık 2026 tarihinde tarayıcıda doğrulandı. İletişim formu boş alanları engelledi ve test POST isteği PHP onay sayfasına ulaştı. Canlı masaüstü ekran görüntüleri aşağıdadır. Mobil görünümün ayrıca test edilmesi önerilir.
+
+
+## Canlı site ekran görüntüsü
+
+<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/04aabb6d-7954-4efb-bccc-51e05733f953" />
+
+
+### Karışım laboratuvarı
+
+<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/e85f9c35-8020-4867-b537-8465d28f759d" />
